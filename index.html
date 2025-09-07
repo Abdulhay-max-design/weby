@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Personal portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    * {margin: 0; padding: 0; box-sizing: border-box;}
+
+    body {
+      font-family: "Cairo", sans-serif;
+      background: #f9f9f9;
+      color: #222;
+      line-height: 1.6;
+      scroll-behavior: smooth;
+    }
+
+    /* ===== Navbar ===== */
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 60px;
+      background: white;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    nav .logo {
+      font-size: 1.5em;
+      font-weight: 700;
+      color: #2575fc;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 25px;
+    }
+
+    nav ul li a {
+      text-decoration: none;
+      font-weight: 600;
+      color: #333;
+      transition: color 0.3s ease;
+    }
+
+    nav ul li a:hover {color: #2575fc;}
+
+    /* ===== Hero ===== */
+    .hero {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      align-items: center;
+      min-height: 90vh;
+      padding: 60px;
+      gap: 40px;
+    }
+
+    .hero-text h1 {
+      font-size: 2.8em;
+      font-weight: 700;
+      line-height: 1.3;
+      margin-bottom: 20px;
+    }
+
+    .hero-text h1 span {color: #6a11cb;}
+
+    .hero-text p {
+      font-size: 1.1em;
+      color: #555;
+      margin-bottom: 30px;
+    }
+
+    .hero-text .btn {
+      display: inline-block;
+      padding: 12px 25px;
+      background: linear-gradient(135deg, #2575fc, #6a11cb);
+      color: white;
+      border-radius: 30px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: transform 0.3s ease, background 0.3s ease;
+    }
+
+    .hero-text .btn:hover {
+      transform: scale(1.05);
+      background: linear-gradient(135deg, #6a11cb, #2575fc);
+    }
+
+    .hero img {
+      width: 100%;
+      border-radius: 20px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    }
+
+    /* ===== Projects ===== */
+    .projects {
+      padding: 60px 20px;
+      max-width: 1200px;
+      margin: auto;
+      text-align: center;
+    }
+
+    .projects h2 {
+      font-size: 2.2em;
+      margin-bottom: 40px;
+      color: #2575fc;
+    }
+
+    .project-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 25px;
+    }
+
+    .card {
+      background: white;
+      border-radius: 15px;
+      box-shadow: 0 6px 18px rgba(0,0,0,0.1);
+      overflow: hidden;
+      transition: transform 0.3s ease;
+    }
+
+    .card:hover {transform: translateY(-8px);}
+
+    .card img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+    }
+
+    .card-content {padding: 20px;}
+
+    .card-content h3 {margin-bottom: 10px; color: #333;}
+    .card-content p {color: #555; margin-bottom: 15px; font-size: 0.95em;}
+
+    .card-content a {
+      text-decoration: none;
+      background: #2575fc;
+      color: white;
+      padding: 10px 20px;
+      border-radius: 25px;
+      transition: background 0.3s ease;
+    }
+
+    .card-content a:hover {background: #6a11cb;}
+
+    /* ===== Contact ===== */
+    .contact {
+      padding: 60px 20px;
+      background: #f0f4ff;
+      text-align: center;
+    }
+
+    .contact h2 {
+      font-size: 2.2em;
+      margin-bottom: 20px;
+      color: #6a11cb;
+    }
+
+    .contact p {
+      font-size: 1.1em;
+      margin-bottom: 10px;
+    }
+
+    .contact a {
+      display: inline-block;
+      margin-top: 15px;
+      padding: 10px 20px;
+      background: linear-gradient(135deg, #2575fc, #6a11cb);
+      color: white;
+      border-radius: 25px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    @media (max-width: 900px) {
+      .hero {
+        grid-template-columns: 1fr;
+        text-align: center;
+        padding: 40px 20px;
+      }
+
+      .hero-text {order: 2;}
+      .hero img {order: 1; max-width: 300px; margin: auto;}
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav>
+    <div class="logo">Abdelhai Daikha</div>
+    <ul>
+      <li><a href="#home">Home</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact us</a></li>
+      <li><a href="#contact">Certifications</a></li>
+    </ul>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero" id="home">
+    <div class="hero-text">
+      <h1>
+        <span>Future AI & Data Science Innovator</span><br>
+        
+      </h1>
+      <p> 
+        Future AI Specialist | Passionate about Artificial Intelligence, Data Science, and Innovative Research
+      </p>
+      <a href="#contact" class="btn"> Contact us</a>
+    </div>
+    <div class="hero-img">
+      <img src="abdelhadi.jpg" alt="صورة شخصية">
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section class="projects" id="projects">
+    <h2>My Projects</h2>
+    <div class="project-grid">
+      <div class="card">
+        <img src="yy.png" alt="مشروع 1">
+        <div class="card-content">
+          <h3>Project 1</h3>
+          <p>🌸 Iris Flower Classification App</p>
+         <a href="https://4jfwwnpi65shsfmgxmqxsa.streamlit.app/" target="_blank">View the project</a>
+
+        </div>
+      </div>
+      <div class="card">
+        <img src="login.png" alt="مشروع 2">
+        <div class="card-content">
+          <h3>Project 2</h3>
+          <p>🔒 Password Strength Checker
+</p>
+          <a href="https://chatbot-bwu5y3nykvdszyszvxe2ea.streamlit.app/
+" target="_blank">View the project</a>
+
+        </div>
+      </div>
+      <div class="card">
+        <img src="screen.png" alt="مشروع 3">
+        <div class="card-content">
+          <h3>Project 3</h3>
+          <p>🌍 Language Learning Chatbot with Custom Vocabulary
+</p>
+          <a href="https://chatbot-juhev8xfr4kwf4qvdyduyq.streamlit.app/
+" target="_blank">View the project</a>
+
+        </div>
+      </div>
+      <div class="card">
+        <img src="bar.png" alt="مشروع 4">
+        <div class="card-content">
+          <h3>Project 4</h3>
+          <p> 📊 Student Grades Analysis Dashboard</p>
+<a href="https://dashboard-jvxbykupwn42l8dsphyvje.streamlit.app/
+" target="_blank">View the project</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="contact" id="contact">
+    <h2>Contact us</h2>
+    <p>📞 phone number: <strong>+213 541847962</strong></p>
+    <p>Email: <strong>abdelhaidaikha@gmail.com</strong></p>
+   
+  </section>
+ <title>some certifications</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f5f5f5;
+      margin: 0;
+      padding: 0;
+    }
+
+    .certificates-section {
+      background: #fff;
+      padding: 20px 10px;
+      overflow: hidden;
+      position: relative;
+    }
+
+    .certificates-container {
+      display: flex;
+      gap: 20px;
+      animation: scroll 20s linear infinite;
+    }
+
+    .certificate {
+      min-width: 1px;
+      flex-shrink: 0;
+      background: #fafafa;
+      padding: 1px;
+      border-radius: 20000px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      text-align: center;
+      transition: transform 0.3s ease;
+    }
+
+    .certificate img {
+  width: 30%;   /* تصغير النسبة */
+  height: auto;
+}
+
+
+    .certificate:hover {
+      transform: scale(1.05);
+    }
+
+    /* الحركة */
+    @keyframes scroll {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-50%); }
+    }
+
+    /* تكرار الشهادات لملىء المساحة */
+    .certificates-wrapper {
+      display: flex;
+      width: max-content;
+    }
+  </style>
+</head>
+<body>
+
+  <section class="certificates-section">
+    <h2 style="text-align:center; margin-bottom:20px;">📜 some certifications</h2>
+    <div class="certificates-wrapper">
+      <div class="certificates-container">
+        <!-- شهادة 1 -->
+        <div class="certificate">
+          <img src="1.png" alt="شهادة 1">
+          
+        </div>
+        <!-- شهادة 2 -->
+        <div class="certificate">
+          <img src="2.png" alt="شهادة 2">
+          
+        </div>
+        <!-- شهادة 3 -->
+        <div class="certificate">
+          <img src="3.png" alt="شهادة 3">
+          
+        </div>
+        <!-- شهادة 4 -->
+        <div class="certificate">
+          <img src="4.png" alt="شهادة 4">
+          
+        </div>
+        <div class="certificate">
+          <img src="5.png" alt="شهادة 4">
+          
+        </div>
+        <div class="certificate">
+          <img src="6.png" alt="شهادة 4">
+          
+        </div>
+      </div>
+
+      <!-- تكرار نفس العناصر حتى تكون الحركة سلسة -->
+      <div class="certificates-container">
+        <div class="certificate">
+          <img src="1.png"alt="شهادة 1">
+          
+        </div>
+        <div class="certificate">
+          <img src="2.png" alt="شهادة 2">
+          
+        </diV>
+        <div class="certificate">
+          <img src="3.png" alt="شهادة 3">
+          
+        </div>
+        <div class="certificate">
+          <img src="4.png" alt="شهادة 4">
+          
+        </div> 
+        <div class="certificate">
+          <img src="5.png" alt="شهادة 4">
+          
+        </div>
+        <div class="certificate">
+          <img src="6.png" alt="شهادة 4">
+          
+        </div>
+      </div>
+    </div>
+  </section>
+
+</body>
+</html>
